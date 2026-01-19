@@ -4,46 +4,49 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
-    />
-    <link rel="stylesheet" href="./css/style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&family=Roboto:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
   </head>
-  <body class="body">
+  <body>
     <header class="header">
-      <div class="container container-header">
+      <div class="container">
         <nav class="header-nav">
-          <a href="/index.html" class="logo"
+          <a href="/index.html" class="logo header-logo"
             >Web<span class="logo-color">Studio</span></a
           >
           <ul class="header-menu">
             <li class="header-menu-item">
-               <a class="header-menu-link" href="./index.html">Studio</a>
+              <a class="header-menu-link" href="./index.html">Studio</a>
             </li>
             <li class="header-menu-item">
               <a class="header-menu-link" href="">Portfolio</a>
             </li>
             <li class="header-menu-item">
-               <a class="header-menu-link" href="">Contacts</a>
+              <a class="header-menu-link" href="">Contacts</a>
             </li>
           </ul>
         </nav>
         <address class="address">
           <ul class="address-menu">
             <li class="address-menu-item">
-              <a href="info@devstudio.com" class="address-menu-link"
+              <a href="mailto:info@devstudio.com" class="address-menu-link"
                 >info@devstudio.com</a
               >
             </li>
             <li class="address-menu-item">
-              <a href="+11 (000) 111-11-11" class="address-menu-link"
+              <a href="tel:+11 (000) 111-11-11" class="address-menu-link"
                 >+11 (000) 111-11-11</a
               >
             </li>
@@ -53,18 +56,18 @@
     </header>
 
     <main>
-      <section class="order">
-        <div class="order-container">
+      <section class="order section">
+        <div class="container">
           <h1 class="order-text">Effective Solutions for Your Business</h1>
           <button class="button" type="button">
-            <span class="button-text">Order Service</span>
+           Order Service
           </button>
         </div>
       </section>
 
-      <section class="features">
+      <section class="features section">
         <div class="container features-container">
-          <h2 class="visually-hidden"></h2>
+          <h2 class="visually-hidden">Features</h2>
           <ul class="features-menu">
             <li class="features-item">
               <h3 class="features-title">Strategy</h3>
@@ -98,8 +101,8 @@
         </div>
       </section>
 
-      <section class="ourteam">
-        <div class="container ourteam-container">
+      <section class="ourteam section">
+        <div class="container">
           <h2 class="ourteam-title">Our Team</h2>
           <ul class="ourteam-menu">
             <li class="ourteam-item">
@@ -109,7 +112,7 @@
                 width="264"
                 height="260"
               />
-              <div>
+              <div class="div-ourteam">
                 <h3 class="ourteam-name">Mark Guerrero</h3>
                 <p class="ourteam-text">Product Designer</p>
               </div>
@@ -121,7 +124,7 @@
                 width="264"
                 height="260"
               />
-              <div>
+              <div  class="div-ourteam">
                 <h3 class="ourteam-name">Tom Ford</h3>
                 <p class="ourteam-text">Frontend Developer</p>
               </div>
@@ -133,7 +136,7 @@
                 width="264"
                 height="260"
               />
-              <div>
+              <div  class="div-ourteam">
                 <h3 class="ourteam-name">Camila Garcia</h3>
                 <p class="ourteam-text">Marketing</p>
               </div>
@@ -145,7 +148,7 @@
                 width="264"
                 height="260"
               />
-              <div>
+              <div  class="div-ourteam">
                 <h3 class="ourteam-name">Daniel Wilson</h3>
                 <p class="ourteam-text">UI Designer</p>
               </div>
@@ -154,8 +157,8 @@
         </div>
       </section>
 
-      <section class="portfolio">
-        <div class="container portfolio-container">
+      <section class="portfolio section">
+        <div class="container">
           <h2 class="portfolio-title">Our Portfolio</h2>
           <ul class="portfolio-menu">
             <li class="portfolio-item">
@@ -164,7 +167,7 @@
                 src="./images/portfolio-1.jpg"
                 alt="Banking App"
               />
-              <div class="port-title-text">
+              <div class="port-div-text">
                 <h3 class="port-title">Banking App</h3>
                 <p class="port-text">App</p>
               </div>
@@ -175,7 +178,7 @@
                 src="./images/portfolio-2.jpg"
                 alt="Pay with your phone"
               />
-              <div class="port-title-text">
+              <div class="port-div-text">
                 <h3 class="port-title">Cashless Payment</h3>
                 <p class="port-text">Marketing</p>
               </div>
@@ -186,7 +189,7 @@
                 src="./images/portfolio-3.jpg"
                 alt="Meditation App"
               />
-              <div class="port-title-text">
+              <div class="port-div-text">
                 <h3 class="port-title">Meditation App</h3>
                 <p class="port-text">App</p>
               </div>
@@ -197,7 +200,7 @@
                 src="./images/portfolio-4.jpg"
                 alt="GPS for Taxi"
               />
-              <div class="port-title-text">
+              <div class="port-div-text">
                 <h3 class="port-title">Taxi Service</h3>
                 <p class="port-text">Marketing</p>
               </div>
@@ -208,7 +211,7 @@
                 src="./images/portfolio-5.jpg"
                 alt="Wellpaper Design"
               />
-              <div class="port-title-text">
+              <div class="port-div-text">
                 <h3 class="port-title">Screen Illustrations</h3>
                 <p class="port-text">Design</p>
               </div>
@@ -219,7 +222,7 @@
                 src="./images/portfolio-6.jpg"
                 alt="Studding girl"
               />
-              <div class="port-title-text">
+              <div class="port-div-text">
                 <h3 class="port-title">Online Courses</h3>
                 <p class="port-text">Marketing</p>
               </div>
@@ -230,7 +233,7 @@
     </main>
 
     <footer class="footer">
-      <div class="container footer-container">
+      <div class="container">
         <a href="/index.html" class="footer-logo"
           >Web<span class="footer-logo-color">Studio</span></a
         >
